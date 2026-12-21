@@ -1,0 +1,12 @@
+REGRESSION — diabetes dataset
+Development rows: 331 | Held-out test rows: 111
+dummy validation MAE 66.58
+linear validation MAE 45.59
+polynomial_degree_2 validation MAE 50.07
+
+CLASSIFICATION — iris dataset
+Development rows: 112 | Held-out test rows: 38
+dummy validation macro F1 0.169
+logistic validation macro F1 0.963
+knn validation macro F1 0.945
+svm validation macro F1 0.954

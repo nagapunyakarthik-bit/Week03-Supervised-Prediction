@@ -1,0 +1,4 @@
+case,input,expected_behavior,actual_behavior,result
+REG-01 single input row,[[4.0]],One numeric prediction is returned.,"Prediction array shape = (1,); value = 9.00",PASS
+CLS-01 single input row,First row from built-in Wine dataset,One valid class label is returned.,"Prediction shape = (1,); predicted class = 0",PASS
+CLS-02 empty input boundary,Array with zero rows and 13 features,The estimator rejects empty input with a clear validation error.,"ValueError raised as expected: Found array with 0 sample(s) (shape=(0, 13)) while a minimum of 1 is required by StandardScaler.",PASS
